@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-08T15:30:17.558998+00:00",
+  "updated": "2026-12-09T16:04:57.456234+00:00",
   "note": "These are web search leads, not verified event listings or approved outreach opportunities.",
   "leads": [
-    {
-      "title": "Juneteenth celebrations across Las Vegas valley this weekend - KLAS 8 News Now",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGtaMFFWQ2xQRk8zS04ydzZoWWowWW5iWHFNM0VwQThEanl4R2ZNd2hQcGJnWkl5Y0pVUWxNczlXMDgtNDc2NlBoUU9SM2lxbE5yb0M2WUlIUzAta1ZISmFGekdJRGlYT0Nvbml1UFhCdUJfbXIxcElJQlVpNUMzTkdkRW1XQkpCRThzMUdIeHJUdmNya3RIMFBkUzZodEp1TkVCQ9IBqgFBVV95cUxNT19wVmppNklRQzlxRHVTS29qekttd2VrRjV6dHk3bGZvTzZDd1EwX2gzeldQeHk3UWM1WXFCZ2pyYlpmU3lrN1RrZW96T3FYTV9qM3VMcG84TzVNQTJZNTVGMW5uNnFYQVZlSVBSTExaaFRmNGFYOHMxT1JLUmlKTWlGRE8ydVU1TlRyckt2NUpwV0tPYWsyeC1qaVItSUNTc01FUmhGbk82UQ?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Juneteenth festival parade 2027",
-      "published": "Wed, 17 Jun 2026 07:00:00 GMT"
-    },
     {
       "title": "Las Vegas teen crowned Miss Juneteenth Nevada queen - FOX5 Vegas",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFlVTTlSSFdTS1hmeG9PclJPdnFIV19vUjE5R0JiWmJvQkRDNUhBOE9lZTNmU29PQVlLa0RwcWRrelpKSFR5eFBGWElWclpRdENlRlpaVmtDcVBMUW5sQW5ic0Q0NVFaNDNqZFFBdG5qZWkwZWJ2WEw1dmlSTGJPTFZSV0d5ekwyZTdnUUwwVHZreHc?oc=5",
@@ -45,13 +38,6 @@
       "published": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "US rent price projections for 2027 and why Americans could pay more for housing - https://latination.com/",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGclRWUlE0SEhIeVpsRzN0ZEhlZEgzS3dOWWVrYTJ6SHJXNXNndDFIZjdab2M5OFBEamxueWp3ejg3enBvclRWUkRGVklmZEdmT2RNZlFmNzdlWUQtbXA2TmRKUEVkbGxrRkxTaElwdjNkWjlocVZKWV9CUQ?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Black History Month events 2027",
-      "published": "Mon, 07 Dec 2026 19:34:49 GMT"
-    },
-    {
       "title": "Top Events & Festivals in Philly: A Season-by-Season Guide for Fall, the Holidays & Beyond - Visit Philadelphia",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzdSNEZ6WTQyTTN2NDN5UXM4UWtKcEM5ZV9VS01acXVnNlJ3TTJsMXd2T1Y5QWpFWWxTOTMxZmpvWWZVeEwxWDNJNVBlQlVwcVV5UnBOaTdKeldBRVBRR0xTUWRsVmlUcVhKcm9hM3Vpdk5BQjJwLWNma1VMYkwtZTdIcmh6RllwWS1IWGFwM0lVcllLaEE?oc=5",
       "category": "Black / African American",
@@ -59,18 +45,25 @@
       "published": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "Minimum wage increases are coming to 16 US states in 2027 and here’s how much workers will earn - https://latination.com/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HaGxMMVlONWx3dGM4d3JHdk91LWtIRF80THl0Z09jd1dheWs1TUthZEJrT1lDM01USFQwejRMZlVGZWp6QVhiUUhoMS1TdGg4QXNfTkk2anotNVNpdUN0UWp5QW1mZmo1NzNVRVI4RXE?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Black History Month events 2027",
+      "published": "Mon, 07 Dec 2026 18:30:22 GMT"
+    },
+    {
+      "title": "First Friday expected to return in February with new safety rules after deadly shooting - FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1VwUmExcGZnNF9BTHhBR2l6NDhteWgxWUxIeU84X3o3UWp5V2xVVVJlNmVZX3N5ZGpxUGFvbWZPRDRWVm10WVU1QkFJU0lONHNSOVBwSkdQd0hCWU10SzJuOHZHVmhUWE42aWxRVGpJVFNEREk3Ul82V1NnUVE3ck1tNjJxZnBoanJDbDB5d2NGd0FRWWhVZEctUm1lWWR1RkI1R1I5QUhOVk80ZTN4NzNGUHVNME5MaVN30gHPAUFVX3lxTFA4VEoyMlZXLUhaQzlpdU9wQUVrVWhYQXZoSU1CQXFvRWpsOUdhanlFZVJFQ0IwME05dDFuN0NrWEJOeGlRRUZsRGhUbDdWSmpzREhhbFdSQjk5Q0dkdnlUMmlWc0JpUkEwMHZxT3FuTlNYT0traWpyY2R3cnV3b1VjSVJUMnV2VGlKX2tlSVRqUXVyaHhSRnk3X08wS3FfbWVzTzV0YmJYNWowY255RF9LTHY3M2RfUDkweFNvSXhnalNKVGZUNWsxcmlzSVZKWQ?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Black History Month events 2027",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "Dolly Parton to Join R&B Hall of Fame — Beyoncé, Janet Jackson and Usher Among Nominees - Complex",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQmg4ajA2NGptN2wyVXlMWjJhLWozMzJrNGtsaUZJZ3U1Wk1WbE05U3JCZ2xCby1UTkJQazVfUWhpNm1NaWFJTDVMV3ZKVkJ2UmZ0MnZfaFlRTXUtdmRwNlRlQUMtUjlTWjlTZ2RaZFNYMlBrV0Nmc0JHNjJzNllnZXhxN2lNN2hsNl84?oc=5",
       "category": "Black / African American",
       "search": "Las Vegas Black History Month events 2027",
-      "published": "Tue, 01 Dec 2026 22:29:15 GMT"
-    },
-    {
-      "title": "Karol G makes stadium history in Bogota with three sold out nights - https://latination.com/",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFcmxSUFJJZnNnYmNsQ3IzX3psQkNjU2xObEljcldibDA5djB6ZUJBQnJJZFFxTFFiMHlUc0kyV0hpN2FqamZwSUlpaExyckJTS0ZteHQyeXlGXy03SlVLbUpfakhJamFNMlNYTW11TjFhRGdZ?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Black History Month events 2027",
-      "published": "Mon, 07 Dec 2026 22:26:21 GMT"
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Camp EDC Launches 12-Day Camping Experience for EDC Las Vegas 2027 - Beatportal",
@@ -80,11 +73,25 @@
       "published": "Wed, 09 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "The Chase Is On: NASCAR Returns to Las Vegas Motor Speedway in One Month - Las Vegas Motor Speedway",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmpwTnM5Nkx6cU03STdncXBhUXFIT2R2bXk2eE8tMENMV28yeWsyeWJtbzB1MjZUcmtkbEpPUmdscFRmUW9HcG85RFNZQXg0MEdvMjhGenpneDdma3VnY0thRlp5cnFTb1ZfdTlwTERHdEcxQ0FzSDhMQ1dLYWswbkZxa0tOUDJtSWItUGxqRklDaGlUTkU4?oc=5",
+      "title": "Utah Golf Rolls Out 2026-27 Schedule - University of Utah Athletics",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaDJ5bERibDB2SlI5UjBGaGE4Y01lWURyYnNTY3ZvWmlLMTQxYXBiRHVaakpHdEx1eDc3aHF0Z05fVFluUmtLQTgzVXhSb0FsNVY5TVl2WFd5YzdiQzg2amwwb21yN3NrVW8ybWtYeFUxNUtBMGl4N2NiNVBpWmYtR09jYnMtZExNZUE?oc=5",
       "category": "Black / African American",
       "search": "Las Vegas Black History Month events 2027",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT"
+      "published": "Tue, 28 Jul 2026 22:47:08 GMT"
+    },
+    {
+      "title": "Book Signing with Butch Meily: From Manila to Wall Street: An Immigrant’s Journey With America’s First Black Tycoon - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQdG96bTZxaWdZczAxSG5ack1jSjhOcl93b0VaTzFRcEJPMmpKOFQtaFBFdWltOHNLakxFYXh0aVNwcUFnQVBzNklKYUlDeDRsOVlSVkROR0JTN0djQ19RdDJpb3ZfTW5nQ0tud2tNOHhRSmd4dFhYNHI3TmZKR1l0T3JLNVlzRFlzT0hlb2xXNTR3Yi11MzBHY3g3YlB6anJCY1ZLYTNpelIxNEdHN2J4T1NKSzJIOFNkbERnckZhY1E5VWQwdW9DZ1VHR2lZaVVBVDV2d0ZCb2NHcUdmYURTZlpqaTFEMzRncm1UX1Z3N0lVWkttZG1zazBIZDNmd19OZWhwY3RQenhvN0x6bV8yckpxemNxXzFMTnFrSmFTWFBFZVVVYVhOZTF3?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Black History Month events 2027",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "US rent price projections for 2027 and why Americans could pay more for housing - https://latination.com/",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGclRWUlE0SEhIeVpsRzN0ZEhlZEgzS3dOWWVrYTJ6SHJXNXNndDFIZjdab2M5OFBEamxueWp3ejg3enBvclRWUkRGVklmZEdmT2RNZlFmNzdlWUQtbXA2TmRKUEVkbGxrRkxTaElwdjNkWjlocVZKWV9CUQ?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Black History Month events 2027",
+      "published": "Mon, 07 Dec 2026 19:34:49 GMT"
     },
     {
       "title": "NHRA releases 20-race schedule for upcoming 2027 Mission Foods season - NHRA",
@@ -94,18 +101,18 @@
       "published": "Thu, 27 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "Bernie Grant Arts Centre to Mark Black History Month With Season of Theatre and Performance - BroadwayWorld",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaHFXYTViOGZvaEphS1ZLQWJnSTJMc2VnSTk3MnlQa2thY0t4TVk3U0oxOW51djRQZmdrckJUVTZkNmw5UVM5STMtcFFySFdlQnBkTi1KdVV1bURIOXFoRzVudzRPOWJ0Smt4azNJeVU3RzRKOGlGakZCenVwRFVUd3JEaTBCNG1uQ1hjTXRmT2ZjSjByRzRzYXpxMkx5UmNaWndVWEphNVh5WXFnUGY2djJtTG9TQzVEZE55TjJaQUUzYmJXekQ5RnFLMjBpRTY2VXpFMVhKZnZSMFJJdS1wMERMZUI?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Black History Month events 2027",
-      "published": "Thu, 08 Oct 2026 07:00:00 GMT"
-    },
-    {
       "title": "Rafael Nadal announces comeback to tennis for exhibition event in Las Vegas in 2027 - Tennishead",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGFDbG5fbjJMU0pNYkNJZVcyaklKMHpJUVZ3aEdLWU9Hd1p6TXh3Tmc5WXhqQ1UySV9GQU9JMlN5cl9zZ0J0b1BPcXRsTjFYRzBfb2lQN2p5dmJnTzVXVFFsd21QUHA3WXk1aHFGdG1ZQlJVaDg1d2lqWG5sV1liaVNFcXp3UTBHeVJkNWFiU0lwOTUtczF5bkEzNnZvVzk4ZC1wdFZiWVB6Z3M?oc=5",
       "category": "Black / African American",
       "search": "Las Vegas Black History Month events 2027",
       "published": "Mon, 26 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Black History Month Player Spotlight: A'ja Wilson - WNBA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bTZaNTdDRFhtZ0FGS2FzTGN5UWlpbzlpQ1hSb005YTRUXzF2LXczdGcyVDZQcElyVjFxN2tOb0NHUVlkQUxOWVhRTElJQVdxMmVTQTNSdWQwdzNQajE3bXNQcU53a3lxMHVoY1ZXUEd2OGdT?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Black History Month events 2027",
+      "published": "Mon, 02 Feb 2026 08:00:00 GMT"
     },
     {
       "title": "P!NK makes history with 2027 residency at Sphere Las Vegas - Audacy",
@@ -115,18 +122,11 @@
       "published": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Minimum wage increases are coming to 16 US states in 2027 and here’s how much workers will earn - https://latination.com/",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HaGxMMVlONWx3dGM4d3JHdk91LWtIRF80THl0Z09jd1dheWs1TUthZEJrT1lDM01USFQwejRMZlVGZWp6QVhiUUhoMS1TdGg4QXNfTkk2anotNVNpdUN0UWp5QW1mZmo1NzNVRVI4RXE?oc=5",
+      "title": "Thousands celebrate Dr. Martin Luther King Jr. at 44th annual Las Vegas parade - FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzRzTlRzMmJ6TjdzcmszNTItcUNaTTBQWlN5M2xmTnBWM01EVWs3bkpGNkR0UDBFRkotN0tkaHVxX2h3VzJLTDZWSkVxU0VTR2xiRGVHZnVNbGs5bGNqdkFpdzBHZUR3RWRzeDN3VmYxeWFvRUlfVzdCYTlLOUlfbTZkenU0V0JGX3NqQVoxZmhZMm5feGZEM24zVHA1VGFQYTdGYW1NX3Q0SzV3UExBYdIBxAFBVV95cUxQa2NiUTNuT21SZG9fT3NGZ1drZm90aklzU096b0tRWDMyZXU3VXBNU0VxVFM0c205RnJ2ekswQ0gzRUVLVnVXMmd0MUFuWTU3YllMckVqMFY5VjNiZmhlOGxLOUJWZy1FbzJvSEZ2d08xWkQ0bTdSd1JrYmstTlcyMFk2dlhMdmVtbi1BLWNLNG5jZFlvektxTmtNbWQyRjE3Ums5V3FyU0xja3NkcllDYlktMTB0cW9sQTdmbmhpMmp4OFlU?oc=5",
       "category": "Black / African American",
-      "search": "Las Vegas Black History Month events 2027",
-      "published": "Mon, 07 Dec 2026 16:39:40 GMT"
-    },
-    {
-      "title": "College Football Playoff and Las Vegas Preparing to Host Complete Weekend of Events for 2027 CFP National Championship - LVCVA - Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYlpsSnhEYlE2NDFBZndKX055U3VKWERsNmRNMXROcjNsQ0llTGRCNDV5MXZTR0pvbzI4VVRVNjJ0dnE4a0w4NVZZdF9EbGFpSGtTM0lQQVJpZDYzcnJ2eDZUYkZUSmgtSGZEbkZFQ3VnTldsbWJzLTRVXzRrZHJ6dWRJSDVYR3lFcjVkN3hhUU9ueDdMeDV6LWZaZDd5SHA5YTc3WnVHRGJZQ0ZYZmRNT3hNbmJBNjNaLVJJZWJrQllGVFprUWNGd24takhUUkJnSGgxTjAyWVNLOHc3ck04T0ZYZUhnUnpiLWZ4LTVIZlhXOF9wbktvWU44b3BDX1lyS1pUdTIyZ1U?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Black History Month events 2027",
-      "published": "Tue, 07 Apr 2026 07:00:00 GMT"
+      "search": "Las Vegas Martin Luther King parade 2027",
+      "published": "Mon, 19 Jan 2026 08:00:00 GMT"
     },
     {
       "title": "State of the City Address - City of Las Vegas (.gov)",
@@ -143,11 +143,11 @@
       "published": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "NDOT announces major roadwork, lane closures across Las Vegas valley - FOX5 Vegas",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVl82RnJPTEZQSW1vcGFEYWJTZXM1ZUc3YmxpTWMwZTlueVNON2pRNWhxTXJOZEdjNVhXR0tRa2lHTlZ6S0RTbndHWm9ZNGk2VWhsY2FXSXhnek5Vai0xNElRNzZyT0dxa3U3UEZzSnBPdzl3Zm83QTh2Q09KLVZuZGhpS3BlVUg3N0RmVnBFdXkzd28xVmR1RFI2cE1NcHdnTjdkTGcyZUk?oc=5",
+      "title": "9 things to do this MLK Day holiday weekend across the Las Vegas valley - KLAS 8 News Now",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVlscW5TcGpaa3QwbUNZVG9QY1BZTUJINXR0V3pqTVJRbG1Xcm5oUXc5aDVQRjlVZHAxTlNveDd1MXJXQ1RGb2xhQ3huV0VZT2RqTklZUGZfS0Jna0V5T1hwYk9CN3pXQ3lPZHJqaHhrNnJZSlRCaWNRZEtQRUxjOTNMTE1malRHdG9EQWtpTUpQQWhmQU1lWUV4bHo3ZnZ1NktEeUg3R0hWZWEtWWfSAbMBQVVfeXFMTVJXbEFlYVNUODl0Y1NLcGE4VHducXV5al9XUzNNU01uUDdzSFF1RjAxSTczeGdudWd0cUsyUDl4YVBad1hySUtaNDBqNThHSTZPNHA1QU1wYS1MOFRYYmFwVy1CNDU2YjNSMV9uQVpYTEcwbjFUbEdQMHU1LV9IUWJVR1pvOEcyVXY4MTB3NUc4NFQxTjh4UjhmOXQzcE1xb0RXMFBVN2duMjM2YjJEZ3NhT1k?oc=5",
       "category": "Black / African American",
       "search": "Las Vegas Martin Luther King parade 2027",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+      "published": "Thu, 15 Jan 2026 08:00:00 GMT"
     },
     {
       "title": "‘Children of Blood and Bone’ Brings Its Warriors to New York Comic Con — and Hollywood Is Watching - Los Angeles Sentinel",
@@ -164,6 +164,13 @@
       "published": "Thu, 15 Oct 2026 07:00:00 GMT"
     },
     {
+      "title": "NDOT announces major roadwork, lane closures across Las Vegas valley - FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVl82RnJPTEZQSW1vcGFEYWJTZXM1ZUc3YmxpTWMwZTlueVNON2pRNWhxTXJOZEdjNVhXR0tRa2lHTlZ6S0RTbndHWm9ZNGk2VWhsY2FXSXhnek5Vai0xNElRNzZyT0dxa3U3UEZzSnBPdzl3Zm83QTh2Q09KLVZuZGhpS3BlVUg3N0RmVnBFdXkzd28xVmR1RFI2cE1NcHdnTjdkTGcyZUk?oc=5",
+      "category": "Black / African American",
+      "search": "Las Vegas Martin Luther King parade 2027",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "California Could Rename Its ‘Cesar Chavez Day’ Amid Abuse Claims - Forbes",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUEweng1S2ZVbHM5ZUpycDNVTWJLXzhrTVdQbDk5ekhQSnJnVnd2eWRkMWZqSHQ4OUc3UmxaS05LYXVRd1k1WWZNMUJ6QXpELWxJdjlCTzJXdVNwOGNOVkNDV3hyejdMUU85V1pqZnZxelZtVmJkY0doSUNqTmJQUzVseTVpYkZSNGd5VlRqRmxGMElnYmZaUF91SUZYc3J5YV9jSTZGRktfdGplLUZ4RTJJTF9nVXNWUksxc29QYnVTNEVmUG5QRmN4N2s?oc=5",
       "category": "Black / African American",
@@ -171,18 +178,11 @@
       "published": "Wed, 18 Mar 2026 07:00:00 GMT"
     },
     {
-      "title": "9 things to do this MLK Day holiday weekend across the Las Vegas valley - KLAS 8 News Now",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVlscW5TcGpaa3QwbUNZVG9QY1BZTUJINXR0V3pqTVJRbG1Xcm5oUXc5aDVQRjlVZHAxTlNveDd1MXJXQ1RGb2xhQ3huV0VZT2RqTklZUGZfS0Jna0V5T1hwYk9CN3pXQ3lPZHJqaHhrNnJZSlRCaWNRZEtQRUxjOTNMTE1malRHdG9EQWtpTUpQQWhmQU1lWUV4bHo3ZnZ1NktEeUg3R0hWZWEtWWfSAbMBQVVfeXFMTVJXbEFlYVNUODl0Y1NLcGE4VHducXV5al9XUzNNU01uUDdzSFF1RjAxSTczeGdudWd0cUsyUDl4YVBad1hySUtaNDBqNThHSTZPNHA1QU1wYS1MOFRYYmFwVy1CNDU2YjNSMV9uQVpYTEcwbjFUbEdQMHU1LV9IUWJVR1pvOEcyVXY4MTB3NUc4NFQxTjh4UjhmOXQzcE1xb0RXMFBVN2duMjM2YjJEZ3NhT1k?oc=5",
+      "title": "Las Vegas community leaders share their ways of marking MLK Day - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHBzVXlVakJHZGZpekJIWlZTNkluMTRIQWJhcWhvVVNOZy1ieTJsektEazZOWWIzUUpNcDdUU2tlczJtbkF3M0pCWUNURkJlUjRqRzlGLThJZFJzYXlMWDlOcWVha2R1cndQLTF6dVhwTU83M1MyMGZTcDc3a1hTejhnTElUR2pDY0FId3BScFRsTElEWVpGcTNaZ1R6RWRFV1EwMDFjaEFMaWs?oc=5",
       "category": "Black / African American",
       "search": "Las Vegas Martin Luther King parade 2027",
-      "published": "Thu, 15 Jan 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Las Vegas Dr. Martin Luther King Jr. Parade, among nation’s first, marks 35 years | East Valley | Local - Las Vegas Review-Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnp3NjQ1NHZFd09iRjhxbGJwYUZmazNOUVpKeHRCUFJ0aTMzY05pZ1hOVkxvTTdSZUF2MUlSYW0tNzFTNnpkem5iS1AyWUFPQVRBTlNaLVpDMVJPTjk5OVFLR1NHcnVaUU8tbFphcXk5YTRRRTdOWkwzSUJXcWs5ZlBSOTd2cW55NklFVTZMUnZyNzV1ZkV2Q09LYVU1MHg3eFN1aGQtQ0xqTk1Ca0NPOFlRYTNBb0R2d3pYb3dEYmtKR1k?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Martin Luther King parade 2027",
-      "published": "Thu, 05 Jan 2017 08:00:00 GMT"
+      "published": "Sun, 20 Jan 2019 08:00:00 GMT"
     },
     {
       "title": "Raiders remove interim tag from head coach Antonio Pierce - FOX Sports",
@@ -206,18 +206,25 @@
       "published": "Wed, 15 Jan 2025 00:12:59 GMT"
     },
     {
-      "title": "RCC Flips Script, Wins The WGI West Power Regional - FloMarching",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOanhzN2xuQlJUQUI4RXdyQmpXLXJCQ0hRRjVfSlc3RTRKUWNMT3RPZk1VeTNncEo2ZHI3bVN2X3RLSTl0emVxUGVmeTNzakxwTlQxRjlQdWFoQkEzWTlCbXd4OHdJWWgzQ3oxT3FmaWxycDJhaFRwTXVXblJZSER4ZWMzSWxDSnkyTERKN0N2NVJfbDhMQ1hWcnhR?oc=5",
-      "category": "Black / African American",
-      "search": "Las Vegas Martin Luther King parade 2027",
-      "published": "Sat, 25 Mar 2017 07:00:00 GMT"
-    },
-    {
-      "title": "Las Vegas valley celebrates Hispanic Heritage Month with festivals, food and live music - KLAS 8 News Now",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLWRxWldsdTdBUmx4SUl5WnpIYWtQNUdfQ1U1U3RxeW0yQTZHU0s1NENPREp1NWw1dGwzV1p1YUEzSW52RUcyal9ua3kxRVZqSU1kWGM1NFhudk9jRG9ya01Db0ZwaFQ4UENSQ0FMZERhRjNmMHAtT01wSzBCQlJwXzYzOWRkSTVMRE1VMmFYcmJtcUxoTTRlQWk0Z29WQ1IxMDhUcGtZTXJlRTFwNFdMQUpvWmxiRzF6VXZhLV9MTkZXcHJ2czlsN1IydkNRTE9kampVX0tnWFLSAd4BQVVfeXFMT0JkZ0w0U3ViUmxBZ3BfR0FLOTJTMlNQcFRMWHg0T3pISUJwT1YwQmhHVFVDaXdqbU44VEpDTkhnOVRYNXZpWlY3cl84Nk95Qlg2MXlveWdXWWxRNVFjM0FscTg4T0VYM3Rod1pZMkdONXVzUGw2a2FWVm5qeEtodmlXSTVvUC14bVBtd0VJeS1nNWptcnpYc3g1T0MtUDVZY2lveDJueEg2TVpqZUJuUXI5b1dHbkdvWlh6aVRvVTlKbFltOUxFLU5oNmFDeHpFVnNYMHM4VFBPdDUwbHhn?oc=5",
+      "title": "Billboard’s Music Industry Events Calendar - K-Jewel 99.3 FM",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNjV3OFBsdXRGYmRpMl90RWRudFZHdllwdDU4RThEQmUxUE1FV3N1NkE0cDJzV1BKWFRaQkxxMXBvUlVIWWxQaTFOcFFySnQ2RnB1NUx6RWRtR0ZTTEZtdXB5dUV5ZldUSXNLUEVvOGt2MkRJTFp6R281V3ZyeERSY1U1bGU?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT"
+      "published": "Tue, 08 Dec 2026 20:13:03 GMT"
+    },
+    {
+      "title": "Tiësto to open Austin’s new United Heritage Hall on February 26 - We Rave You",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zaTNPLVc2RkVJZkF1UnZ3X1NFZjczbmw0dkdaZ1l5SHlIOThibndFbXdoWHNGNkYzNnhtbzk4UUprUWJ4MDJqNEZpRjF5NTJnMXNvQ1lKQXY4bzBNUXJpWU1FU0ViMVpXTGxnLTRHNzdXSUQ3UXdoOTNYOWRTdw?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Hispanic Heritage festival 2027",
+      "published": "Wed, 09 Dec 2026 09:52:09 GMT"
+    },
+    {
+      "title": "Tiësto to Play Opening Night of Austin’s United Heritage Hall - EDMTunes",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmpBY05MYU8yWmdpalZNRHdVckY2VFR3MXpSZGN4NnR0Tkg3b3VCVXdMRE9oWmt0a3NUNTVmVWNMOGpNRGdEVEhBTEctRmlOVHpHUzg0cFVBV1BBOUNGVXE4UlFiRUk4NXRvVEs4QWNpcUlBd1BmcE44VVdmMkJmRVBR?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Hispanic Heritage festival 2027",
+      "published": "Tue, 08 Dec 2026 19:19:55 GMT"
     },
     {
       "title": "Las Vegas marks Hispanic Heritage Month with events through December - FOX5 Vegas",
@@ -227,11 +234,25 @@
       "published": "Tue, 25 Aug 2026 07:00:00 GMT"
     },
     {
+      "title": "Tiësto to Open Austin's New United Heritage Hall in February - Beatportal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNay1DQTVNUW5wTFZnMy1Ob1ZwdmFBbW80YjN1VkdSV3A4SGFZak5Jc1I0TmZpb2s0UkZVNUFfcE0tN1YzUTBsTHB4SkNIc05WNUVxaW16S3I3TG41cE1nN3pFTE03cFhhczdEb0x6REwzVjQ2Y1BtbDN2aGc5Y1NxRWNqdnF3ZGxRNVZ2bHdwSVVGSXJiVHRZZzJQSHQ5UkNzSk1ybURLS0VXZw?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Hispanic Heritage festival 2027",
+      "published": "Tue, 08 Dec 2026 16:52:07 GMT"
+    },
+    {
+      "title": "Tiësto to open Austin’s United Heritage Hall - The Music Universe",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDYnMyU3dzTWdsTV9lQ2pYNHc2UTdmbFZoV2J0ZldJQVNvMl9BenlGV0UwZjhKYjlZMlJoY0tXcVFaYUoybEV4dUJGQkJSQmJkOV9LekRRTkFXWWFUM3pZZWsyRUdjYlEzb3dTRDJYQW9oVng2TEVIRGVYWXJzdw?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Hispanic Heritage festival 2027",
+      "published": "Tue, 08 Dec 2026 18:09:50 GMT"
+    },
+    {
       "title": "'Dick Clark's New Year's Rockin' Eve' 2027 Lineup: Lainey Wilson, Raye - Rolling Stone",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeEVIdlFqamtDSkQ3bVVZS2hUcGM5YXVHaVBIUG1TSzNPUExTNTVObk1kdGlaNjZaZk5xRFJtblhvcm1XZGN5OTVFbnpCT0Q0ZkhGNEcxWWE4a3l1b2hUazlnZ2NaLXhMZVlJcExkdTZPZy1jaDNlNmNfd3doY083N0o4MnJweTBNTjJuSUxIQkVmZWQ3cjFvcENhRnBhNmFaZ2NVRQ?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Tue, 01 Dec 2026 22:21:25 GMT"
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Vegas Thrill hosts youth camp ahead of 2027 season - KWQC",
@@ -241,32 +262,11 @@
       "published": "Thu, 03 Dec 2026 06:37:00 GMT"
     },
     {
-      "title": "Billboard’s Music Industry Events Calendar - K-Jewel 99.3 FM",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2lRLW5pdU5XYURWRnhFYVBwV0Yzd3k2NU1UZE5BUk9hTURrWXQ4ZDZBNFBodkFJUjJBVFJHaUZrcW5oU0JJemNfcExLcFNaUkxURHUxbUpIRTNYeTY4bDFWdDZaaXZ2TzlUT1JSZG1rYVUwa1QtVkN2M01XX1ZJZjhTNVk?oc=5",
+      "title": "Longtime Las Vegas chef to open 2nd butcher shop and deli in 6 months - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkREUkpYU1FDY0xsblhHVC1JR0lfX0JnLVNiRFhJNUdtY0xEb0FwX2ZQM0k2TFhoZGZVWkJaY1R3ZmNYS1R6dDY0NWNneTY0Q0U2VFhVSFgxU3l2TzJjVklqSk5kM0lSZVl4bGJSbXZvcTN5U0VPa2RXNExMd1ZlR0ZRdFlIbEkzSWRSNmRzbDVKRmlLYW9VX2dwSFJ0WTVRMWQzQTR1RUdnekItQmlyUXZkQ3VRZzQxeDM2dA?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Thu, 03 Dec 2026 02:06:47 GMT"
-    },
-    {
-      "title": "Foo Fighters Plot 2027 North American Tour With Garbage, Public Enemy, Cage The Elephant & More - Billboard",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVEpTTjBFY0U0dFk4RXpxck1tY1k5S3ViWWlJQUd3VF9Mb05PdTVVMGRSeV9obGIxWTNKOXRSN1IzQWVFOWh2UDVYdVdTVDdCQTlIZ3BIQWxtSzVzNUVLazN3a2gxUHhEUGRTZ3htZC03VDFLZVg3VGJPMXpWbFNlRlZOc1lLVHprd1RhNjA4Um9fd2xhaWc?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Wed, 02 Dec 2026 17:22:35 GMT"
-    },
-    {
-      "title": "Dallas Stars to celebrate Hispanic Heritage - NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQVZ2TTJnS0dIUzdzMjVFWkRyMWR1T08za0d3RjJVQ0JHRTJfem9xTWw5amMzY01wRno4TVZTS1JkcVdfbG91R0Q0ZnAxWGRmYTN3M0gtbEFpTTRVaVdjZVZ5R2o2cFZvWkZaQlFwWUMxc1pYbmhMUW53ZGJfdGd0WTNObkNyS3dZSXduc0QtVkFVTmFIVWFnak9JQTJBdXVnNTdJTnVZSQ?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Tue, 15 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "CHEF JEFFREY WEISS UNVEILS TWO DINING CONCEPTS OPENING IN LAS VEGAS WITH KAEL'S TAVERN AND THE RETURN OF VALENCIAN GOLD - The Tennessean",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSFRQa0pKMkxfRDBMTGpZMnoxbDBQVDJ4d1U2Q3BYSVcxamtuZE5iLVVBTm5XV3B4VldxVkhoQ250ajVQT21sN2RsZVBzV05TNGZVT0JnMnR5VzVQVnd6dU85b21PQkVrZkwwZ0RxQlpPakZLd3FXZDJUZldhR3dDR2hSSTM3TXJzU2NBaXQ2bGQ3R2hIcC12NDdDbUlfLVNZU1M5U1NiTW1sanY3enFDdTBrbG5oMFhEMlIwSjZEOXZsQU0yYU5PWFRKcEVIQ2ozTEU0MEs0RXpNYmRPeGZsdUtxU1dWSGh4UHlGQXQ5MFRKTWRaTXEtcXh2Z0xBRzZqRGMw?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Tue, 01 Dec 2026 21:34:20 GMT"
+      "published": "Thu, 03 Dec 2026 19:41:33 GMT"
     },
     {
       "title": "North Las Vegas celebrates Hispanic Heritage Month with free festival, community events - FOX5 Vegas",
@@ -276,32 +276,25 @@
       "published": "Mon, 31 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "Carín León announces 2027 Las Vegas return - The Music Universe",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10WGFHcjZPT1UtaFNUbjhqbEc1UDctcWhQZWxkTHJqR0huVlg2d3dwNXpYcEFHV3dJbHA1VHhEQkl1bkhPUzB4M2hIX3BYS3h4dzIyQnlIM09ncGZlR1FFeFVsdU43WEIwbnNVZ09fXzBnY0F6b1BPVEUwRTM?oc=5",
+      "title": "Free Clark County Latino Cultural Festival returns for 3rd year - KLAS 8 News Now",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREszQVBOQU9QMmw3eDBid3ZZY1JrcUxHNnJ0RTlmMkVoMmg0RlZkVndWTVJBWVpab3k0a09KUWo2X1NkMks5Tm5HcE0xWGxXaGlXZEJlSVFySGhmaFg4QWZDTGNYWUlRODBYY1lYV3BOWGFZblM0TTdwZkZzaUdPWWtXV01lUUlOWlg4cDhBU1dKOGNRRV9JT0lGWjE2ZGxNMnhnZVU3U1JYWlBYX1V4alFhUlpHOFpjZXfSAb8BQVVfeXFMTVFvR0tZZzRHeE54RzlxUzRWNUloMzJCbE5NVEFpY3VIRTJjdmc3U1VWTkg3ZW5JeGxSMDFvajVsQnZpZ0VUd1I4SUxCWTRBWnA1R1lDZ19mVjNpLV9aaHM5eE5mZUJCRzZLZzdPZE13MkxBUDFZZGQtQVIxSnFSekxDRUpxX3pvTWRRZkN0aURtQ04zeE16VUZWbXRkaDJEeFhjd1pUT0o1RUloRTRmcDlEOUxCU3U4TUdSU3JfMkk?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT"
+      "published": "Thu, 24 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "Daniel Suárez Takes NASCAR Beyond the Track During Las Vegas Visit - Las Vegas Motor Speedway",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU05JMVNDaEhseXFmTTMzYmcweWJKRHV6MVZXSFR6T3E4M2hFdmo5MmVuSTlZejUtR05CVmZFWDhkb3UyTUNHVWxuMGhERjZJUUpZdlBnZTlMSjExdENrX05KRGJQb24wQkxvLUdWWTc0NmtxWVM5bmxWNndhMVN0cHFhaWdLM1E4RzcyQjJqQnBNUEI2Y3pQN3JIVmZqTzZ6?oc=5",
+      "title": "Cinco de Mayo marks the 1862 Battle of Puebla, when General Ignacio Zaragoza led Mexican forces to an unexpected victory over the French army.\n \nWhat started as a local remembrance, especially in Texas, California and many other southern states, has grown into a broader celebration of Mexican American culture, heritage, and community.\n \nAs we gather with family and friends to enjoy the traditions, food, and music that make this day special. Let’s not forget it is also a time to reflect on our shared history while ensuring we celebrate the vibrant contributions of Mexican Americans across our communities.\n \nIf you’re planning to celebrate, please do so responsibly. Make a plan before you go out, use a rideshare, public transportation, or have a designated driver. Looking out for each other helps keep everyone safe. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc0c2TjluNTJpRUo0YTZqd2daLUR3NUg3NWdKYmNDZzNRTG5KRk1XdUd3OUtpakpVZTc3b1Q4bjVvaTQwTVl4N2xENDI3UkFfcWRoMEx3emZDbFpIOGdkYzJoOF9RdlJPLVhXN29SU3UzUFgzM2FsSVV3VXNaTEw1YkVhNXJ0MmVXQngwVkhiY0pUT19CdnFCNmZCY0huLURFRFd1aUNLdlB5Z0pUUVlQWHV5Zks3aXMwWGdNeE5EOTJQaG55YjdLYk9tYXZOblZWOXY2Z1htUFA3My1IeFp4R3pCZW1iSkE3RTRFWUExQ0ZnVlJXVzNWXw?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT"
+      "published": "Tue, 05 May 2026 07:00:00 GMT"
     },
     {
-      "title": "Ballet Folklórico de México de Amalia Hernández to Tour the United States in 2027 for 75th Anniversary Tour - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM0RKOXU2X1E5ajJXY054ejlCZFRESldkMXlKaklOTXdxeDlJWlM5OXNOWFRPU0hYcGc3R3hBRjBqNC1Yc0Q4b3FuQndHaDk5RkNjTWxDTzZVS3BPc1kzSjB2N09hQk55VGxGT213TFQ2dVVhMmNSWFFIeDI1YWYzeUFMYjZwVmVCdXBmaTZRRGEzUExNUGRTZnZOcnEtUjhoV1k3eHl2UC1teDhmSVdJMHRDSlEzV2JtV2gzN0NJdjR0T0FBX3lzcUNiRnpUYUFiOGdpRWdSbHc1X0lialRyempRbjFhSzVpVE54aVFCU0tIZw?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Hispanic Heritage festival 2027",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Los Angeles County Sheriff's Department. HeartDrumMachine · Lunar New Year. Today, Sheriff Luna had the honor of serving as a Grand Marshal in the 127th Golden Dragon Parade, a cherished tradition held in Chinatown that celebrates the rich culture and heritage of the Lunar New Year.\n\nLunar New Year is more than a celebration, it is an opportunity for all of us to learn, share, and appreciate the traditions that bring meaning to so many in our diverse communities across Los Angeles County and beyond.\n\nAs we welcome the Year of the Fire Horse, may this new year bring unity, prosperity, and joy to every family we are proud to serve. On behalf of the men and women of the Los Angeles County Sheriff’s Department, we wish you and your loved ones a happy and prosperous Lunar New Year. 🧧 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcGxXRTZqR2duTEZmX3dsVVpXbkQ3VVBMM0JKUkFlZXIzY1RXMWxjZHVnYUFac1hJSjRpenpMOFJZenZnQV9GbFFJRXc2NGxxZTU5eUtLS0VXUzM0UksxUElicHBSdzlKQkpUSm5fbXpWNUJBaDZBZDh6QWdDN2FOUDlTck1VZXh2VVlFSFFMMFVUZW9PTnYwTGZrejhxSnI1Y0ZvSDlPWkxOdkVPQ19ieExxYnZkclRyTGVkd2dsc0k0d1hSbjBPRklaWFNIUE5pNjdiZ2tVck1IZlhlRVU2S2pITHg5bVRQcVlTSWFraTdpNmo1aWFzeQ?oc=5",
+      "title": "John Mayer extends 2027 Las Vegas Sphere residency. Get tickets today - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbU9UaXlETHhhTmJHNnBMMS01XzNNOW83QXVRMUtRRnVXMkN5OWJrSjZ5OC1jVVJkR0FuaWUxTDdKX1RneFBCaC1XN1VCQ1FId3AwSlhGWXlXdnpGQ0dHb2FWR2Y2dWdDYy1GTkFwNWYxTk9UWDE0UERPSkNld3RSNXFLVzNXT0hidVQ4Ym1IZTRVZHNoczZBXw?oc=5",
       "category": "Hispanic / Latino",
       "search": "Las Vegas Mexican Independence festival parade 2027",
-      "published": "Sat, 21 Feb 2026 08:00:00 GMT"
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Backstreet Boys Las Vegas Sphere tickets are cheaper than ever. Get them now - New York Post",
@@ -309,6 +302,13 @@
       "category": "Hispanic / Latino",
       "search": "Las Vegas Mexican Independence festival parade 2027",
       "published": "Tue, 11 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Los Angeles County Sheriff's Department. HeartDrumMachine · Lunar New Year. Today, Sheriff Luna had the honor of serving as a Grand Marshal in the 127th Golden Dragon Parade, a cherished tradition held in Chinatown that celebrates the rich culture and heritage of the Lunar New Year.\n\nLunar New Year is more than a celebration, it is an opportunity for all of us to learn, share, and appreciate the traditions that bring meaning to so many in our diverse communities across Los Angeles County and beyond.\n\nAs we welcome the Year of the Fire Horse, may this new year bring unity, prosperity, and joy to every family we are proud to serve. On behalf of the men and women of the Los Angeles County Sheriff’s Department, we wish you and your loved ones a happy and prosperous Lunar New Year. 🧧 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcGxXRTZqR2duTEZmX3dsVVpXbkQ3VVBMM0JKUkFlZXIzY1RXMWxjZHVnYUFac1hJSjRpenpMOFJZenZnQV9GbFFJRXc2NGxxZTU5eUtLS0VXUzM0UksxUElicHBSdzlKQkpUSm5fbXpWNUJBaDZBZDh6QWdDN2FOUDlTck1VZXh2VVlFSFFMMFVUZW9PTnYwTGZrejhxSnI1Y0ZvSDlPWkxOdkVPQ19ieExxYnZkclRyTGVkd2dsc0k0d1hSbjBPRklaWFNIUE5pNjdiZ2tVck1IZlhlRVU2S2pITHg5bVRQcVlTSWFraTdpNmo1aWFzeQ?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Mexican Independence festival parade 2027",
+      "published": "Sat, 21 Feb 2026 08:00:00 GMT"
     },
     {
       "title": "“We Get Hispanics”: TelevisaUnivision Showcases Power of Authentic Cultural Connection at 2026-27 Upfront - TelevisaUnivision",
@@ -360,20 +360,6 @@
       "published": "Fri, 17 Jan 2025 08:00:00 GMT"
     },
     {
-      "title": "Texas Independence Day 2027 - Rove.me",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tZFNJNHhoQTVlWWpvTFBuRU1WMFFDVVhrVmJ3aDlJYXE4bnljV05Eby1GT1FmZkdHMWItRWF2RHNfbU9jOFZrbUEtd0NpOXEtUzh4MVRHTzZoTkk?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Mexican Independence festival parade 2027",
-      "published": "Fri, 27 Dec 2024 08:00:00 GMT"
-    },
-    {
-      "title": "Día de la Independencia 2027, Guatemala - Rove.me",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MNE1UM2N1M2RJUlE0cXpWdGtxMGNJZnV5d3JFUi1WeC1oeG9PQnpOV2NVNlJEYzk5OGdkakplQ1NIZmIzdVBxcGRnOXY2bUxGbDM1cnJYaVZ0M1J4QVlkSllR?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Mexican Independence festival parade 2027",
-      "published": "Mon, 22 Jul 2024 07:00:00 GMT"
-    },
-    {
       "title": "Las Vegas hosts free Día de los Muertos family festival at Civic Center - KSNV",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0pEVHNzQlJubVhtTnR3X2VlRzQzRXRxMnUzMkdQNENXMDdJTUxNTlFLOGU3U1V0RTFVTUFWZ0hZZnFIa3RTU3dWMkpGb2dNUU1kT0tKOW5YWTVxdXpqSFBjcHFyRlBhbG1QUHY5aDc4MFd2X0JEeDVPbXpaZ2I0QnJId1ZBNENKdzVNYS1HYVBsSHhxT2czUTJDN2VMQ3U1VVJ5Tw?oc=5",
       "category": "Hispanic / Latino",
@@ -416,13 +402,6 @@
       "published": "Wed, 19 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "Fall fest frenzy: Las Vegas is stacked with festivals this autumn - Las Vegas Review-Journal",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnA0M3Y2aGsteXJxM1lLRDFzMUtHOVNlV2Z0dDB0bC1Xd0pfUWdxY1Jfa1ZXYTk1UUhWeTlneGh1b0xaeUdhcFVoMExlbkUxY1dwY0l5U3p3eEt2aHlrX1ZvZVFFY1NrR0FaeWs5dC1GNjg2U2g0YjZjSEpYRHdial9ONldQSkF1NzFQc2hsRHI5TUdnVEpnb1Vpd0hyVEpka1JUWm1sZ21kNnpnWm85Y2JNQmVzS2JF?oc=5",
-      "category": "Hispanic / Latino",
-      "search": "Las Vegas Dia de los Muertos festival 2027",
-      "published": "Fri, 11 Sep 2026 07:00:00 GMT"
-    },
-    {
       "title": "Where To Celebrate Día De Los Muertos This Weekend - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQklpUnhtMENYMG5hb2RvQ3ZrYmtoc3ZZamtwNndta05zMnZ2OVlGeUl2YmVkVUdHNEFnNzdtcVpPcTFWQ2hGRzB3QWhUWElxTndna0taejBnTUFZNGIwMmhoY2NWaEkwM09BRFR6ZFFQWXBETXpDMHl4M3JVWG96Q1VqOWxBLThqdm92cks3OEpGTndoWnJBR1F3VG9Uc1VxTjNtSWkteXc?oc=5",
       "category": "Hispanic / Latino",
@@ -449,6 +428,13 @@
       "category": "Hispanic / Latino",
       "search": "Las Vegas Dia de los Muertos festival 2027",
       "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Skeleton bike riding, face painting, mariachi, and tacos: How to celebrate Día de los Muertos in Philly - Billy Penn at WHYY",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFNwdWdfTW9nMWlXWTJZOE5JejBnMndoU0lHRG9mVDFLa1Vxb3Y0ajduYzRpWkg1dVV3aXR0cUdlWS1HdEpqY2RuM0dGRXJoLWZSbzIweV80ZWNPc2Q1ZlQzX0M2S1RKeUtOLWtlOWNiYnF2Yzk4a2pXeFd4NTlzeTI4ajRmMVUteXZYclNaLXhndlp0NkM4aERwVmZHejFGUXZTZlVNaEJoX3FHMTZtVXZ1dmZ2SkNtZ3NGb29qYWk2YzdNU2pMYjZ5Uk1vdw?oc=5",
+      "category": "Hispanic / Latino",
+      "search": "Las Vegas Dia de los Muertos festival 2027",
+      "published": "Fri, 28 Oct 2022 07:00:00 GMT"
     },
     {
       "title": "Silver state standouts: 36 must-see places across Nevada - Las Vegas Review-Journal",
@@ -535,6 +521,20 @@
       "published": "Tue, 13 Oct 2026 07:00:00 GMT"
     },
     {
+      "title": "Morning Download: Nevada swimming makes $10,500 in revenue from UNLV meet - Nevada Sports Net",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHhNZEx4SVZVbDlaT2lyX3NnaDMwa3Q3Q1plXzVnNmNjNWN1dlJUd19CbERKS19HVmpsQ2ZETndLZ2ZCN3JVNVlaSUJoMmY5NnFHMTBaWXI0Q3hIa1B0U3A2dUFhV3VWc3RKYmdWa2pfYUpBaTB3NWNISEs4Zy1tb0FkZGxoWEx3OTFZa3VuLXJhRFF5OVlNQUhwNGFHLVFCaXRlQ1ZBbHJmampUNm9EVFVfSQ?oc=5",
+      "category": "Native American / Indigenous",
+      "search": "Nevada Indigenous Peoples Day event 2027",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Palms Casino Resort | 10/12/26 - KTNV Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUy1hZWFTaHBULWt3UkQ4U1BENEs5TGRGYlhuSXo3ZDJKenBPdjFUemd3VW11MUljc3EwUGFXMUthcWlpMU9ONnNvOFBwTlRBOVJMXzF4clA5ZjVIOXp5YmJXVW83SGhlUkNuN0pTOA?oc=5",
+      "category": "Native American / Indigenous",
+      "search": "Nevada Indigenous Peoples Day event 2027",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "GFL announces NSAC approval for Las Vegas card — four days after it missed its launch event - MMA Mania",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNE9aWVRyTXVjV01HLVNxNzEwYU9CbWYtVF9CUmx6cGJYV1M1OTJROTM1djBoZkVTR3J5bnRfXzN6aWV3ZndUeElqTHR6ZmVpdDJTczhsVEsydTNmdTR5QV9OVHE3VFFuMzBNWk5NQnNRaGRvcE5GaFJPMUVKdktReThQQ0ZZY3Mwamg5TGxTd0ZocjQ3RHlpYi1ENUo5c25DeE44aER4cU01MkZtWjdISFZjVVFyTDFubVJYX2JCSzk4YWljd0FWMVBUdWhrM0U?oc=5",
       "category": "Native American / Indigenous",
@@ -549,18 +549,11 @@
       "published": "Mon, 02 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Golden Knights reveal mystery logo, announce full 2026-27 schedule - KSNV",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjdFR0VBM1lJMTFrSkE0eG9XMkFNMXFxWGVHVXRxZzdTM3A3bGV3OUZ0VmkyZjV6TmVXZERNWGNUUjVKd0VnOUpZR0hUTUgyMHV4Si00eU42VktkWXU4RXFqLXBlbFJQdzRONm9PazNONnF1V21rM0c2eHRBLTVoZlVSUmJJUzVxVVVFblJ0TWh3N0VGRG5UU21YdVdQTldpUkw5Slp5ZlV5UUdxdXVfWTdFYmFjekFseDh1ZUNrU0hKeVE?oc=5",
+      "title": "Today for Tomorrow - Communities in Schools | Philanthropy | Event - Las Vegas Review-Journal",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUNHcW92dUVYTXZkZktUSkZ6QzVRZldLUk9QLXlTc0NfOWpXZXRIMU5FQnpSS29XZjBBcDZjX1Z2ZExseGdFSzJSaWJ2WFIxVlBVcThzaF82YlJta081a1ZKQnk3SlE4Zmtfc2ZiLXNGbl9DaVVzeW41ZmZRcjl3U0diYVZBVmw4TU9JSXhMdUVQSnFsYjlWZ1dNNmE3Z2hpRThOZlZybzBwbm54Rm9RZmtHNVlYdVNPWU9UaTVpME1GSUU1LVQyZTdPaTI?oc=5",
       "category": "Native American / Indigenous",
       "search": "Nevada Indigenous Peoples Day event 2027",
-      "published": "Thu, 16 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "title": "2026 Future Games - Prep Baseball",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BNFlpamtIOHljVUdSUC1yUm9RT1VUcTZ0ZU9LRzJ3bWRNZmtQamhpdmpTdzg3UDRSdWJrN0xFeTEtX1VpdndpN09qX2lfQVRGWndOTFZpSGZiM0lBb09RZ1VB?oc=5",
-      "category": "Native American / Indigenous",
-      "search": "Nevada Indigenous Peoples Day event 2027",
-      "published": "Thu, 05 Mar 2026 22:32:18 GMT"
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Sand Harbor - Nevada State Parks (.gov)",
@@ -591,18 +584,18 @@
       "published": "Fri, 28 Oct 2022 07:00:00 GMT"
     },
     {
-      "title": "Aaron Ford ethics fine, Henderson police settlement and CCSD school closures - Nevada Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHJLY1VNR1J0RkU5cjFpUjQycjRvdlczaFVlRWVHMmdGSlQxckxwRDNtZk1nSlY1bWhnc3Nfc25kSTZkeUNXVjFaaU0zY0c2aFoyTEZfMzVfNE9zR3JhLWRVUF9YbDMxSl9PN2hYLU9BNXNFbTlhN3hlM2dMM0djWDhWWk95al9QN1p2NHdSWFZfcDJvb0RQWVB1X25MN29MczdjZFdXVVZMUmNrZjE4alhOSkNyZzVf?oc=5",
+      "title": "Janesvlle's Pistons & Props lands U.S. Air Force's Raptor F-22 as 2027 airshow headliner - GazetteXtra",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZxNXkzZFlwVmlpVDFrcnBSUy14RHZPWFhBb0VJQ1dMNWVONFV3NGZsNXFHODdsY2pmU0lHZUxfNkdlMGFCN3o5TlpCNkh4STFCQ2kwVU1Ed1V3RDd6SXhFVGhodnI2N1gyYzlaYUc0QVhHeHZCaDBNMnpEbkxPN0tVMFNlUFYxSTVzQUZrT1pLLWk4Tk1oMzBic1BuazV0ZDlFNDJ6VENwTmxwbGFuSVVkdHRyVDZKMWw2di1UTTAzcDFyMmphVkQ2SnJXbk15R04zS1NfQ1lyMjEyTldmUWVqVDlmSkpnUDVXU0tVUk9JVndKcFRzY0FB?oc=5",
       "category": "Native American / Indigenous",
       "search": "Las Vegas Native American Heritage Month 2027",
-      "published": "Thu, 03 Dec 2026 20:21:00 GMT"
+      "published": "Tue, 08 Dec 2026 21:50:00 GMT"
     },
     {
-      "title": "November highlights Native American cultures, from salmonberry picking to traditional tattoos - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVI0YmxyVm9idTdUWG1Zb1dZeHQzQkFnamJXaXJsQXYxRHZFWmpvZWlrTHpkdnFCX3ZTSzhRVC0wMkJKVXd3VjN2VVB6NGhDNjNvc0taQnZNTW4tUW5aSDRyS2t1Qnh4WFVLUDhuLWdNYlFrckNlcXBGT0lpOGE2a0dkMVA4eEJtSk9YSHBwTzQ0OFJxelpMVzdHUnlzdXN6emZ0cHlzLUlvUE1BOEFRWjRNNA?oc=5",
+      "title": "Native American Heritage Month 2026: why it is in November, and the beadwork in Google’s Doodle - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0o2bVhVdUY5eG5BUUZEdnVqdmNvZzhkamM2VVZiVUFZam5QMnltMkFHOHZfODBPOW5hNEtjWGRWaTdCSTItemk3NUVuY1ZOUXdDRzJ0TkpzTzJXcEVBc2lfSTRYc2wzNjlCYW9PMnUxZnp5ZU5KalZ1LUV5eEJhOW9McHMzc2pqalBHQkdLQ25LSUt1a3pncjl1OTltWHoxNlE?oc=5",
       "category": "Native American / Indigenous",
       "search": "Las Vegas Native American Heritage Month 2027",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT"
     },
     {
       "title": "Art Dealer Sentenced for Falsely Claiming Native Heritage - Hyperallergic",
@@ -610,6 +603,13 @@
       "category": "Native American / Indigenous",
       "search": "Las Vegas Native American Heritage Month 2027",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "November highlights Native American cultures, from salmonberry picking to traditional tattoos - WSLS",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3ptemNXbnpDZGxRZUJ5WDJxYjE5M3hpaTBSYmxSekZVeEFQYzYtUWhkUUZMVmxsS0Vpd3prMDVVNnVqWlQwTkljNXYxYkFUemFSQ21oa0QzNmZnU0xmM3lvYjF3UWEwTTVMN3FLUE02aXJkY3Zhdmt4LUE2YVJRUndGczZtN3RRa3JoWkVLR0lrbmNta3pGWVpEN2M2bzh5UUptanlYcXNRd0JoU2Z0NUhueTRiRXdrTWVuclhMYTlKT19pV1hhcGtheHRnUHFBTWhnb0RIc2hOeExMVXpr?oc=5",
+      "category": "Native American / Indigenous",
+      "search": "Las Vegas Native American Heritage Month 2027",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Etihad Rail announces eight daily passenger train services for Liwa International Festival 2027 - Gulf Business",
@@ -624,6 +624,13 @@
       "category": "Native American / Indigenous",
       "search": "Las Vegas Native American Heritage Month 2027",
       "published": "Thu, 20 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Aaron Ford wins, Nevada ballot measures pass and midterm turnout surges - Nevada Public Radio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWZrbzlkWHdock1xOFVFUkRnaTc3RllyZEhzSVpjM24zY0Q5Y3JOU0Y5LUdZTVdDWEtURE1pQ1JKZkNLMV9KSmx5MW5hem1lRWJQbzgxYWJVZ3RvYU5Dc1N1QXJQVzgyMnlXdVQ1Z1NtOS1ONDZqYmlzS20ydWlWbVZlTFktSXkwQ250QmRCWlpGWE1LbXQ1Z3hRd3JyTUZMQWNlYkF3bHgwbFpiaUlxdjBn?oc=5",
+      "category": "Native American / Indigenous",
+      "search": "Las Vegas Native American Heritage Month 2027",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Insider Look at The HISTORY Channel, Holland America Partnering on Alaska Explorer Journey - Travel Pulse",
@@ -645,27 +652,6 @@
       "category": "Native American / Indigenous",
       "search": "Las Vegas Native American Heritage Month 2027",
       "published": "Thu, 14 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "MEET THE WOMEN LEADING THE LAS VEGAS GRAND PRIX - Formula 1 Las Vegas Grand Prix",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jWEJZTTFyQmQ3NUNlNGlfTXAxeTBGMEo1Sk1QcWFvQkhvRTJJX3I3SklVTW1mQ0Uwd1E4WVdIcUVrQU8xcC0zNjczMmFJQUdtZ09nbWVkRGo0NnNENURBQllaSHpLdw?oc=5",
-      "category": "Native American / Indigenous",
-      "search": "Las Vegas Native American Heritage Month 2027",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Meet the record 5 Black governors elected to lead states - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmZyODgtM1Z2R19YZFppVVRsQTIzMmxTYm9TTW1ncGY4Wi1ONGhRMmFlWllBYjVUWlZhSUVZNnBVS3JNOThadklBcUlUZExxWS1fdnBEUTN4ZUdjekwzT0E0QTYxVW1jSzBNQWxWVTR4bDRSMXhyeXNNT25wRXczc1JYYVRQY25mSk4tcXRtVmZJTkFFdWFOdk1vS09EUGdLZWZ6ZXhORmlHRTU5RldKSlNfM1RHNGc?oc=5",
-      "category": "Native American / Indigenous",
-      "search": "Las Vegas Native American Heritage Month 2027",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "31 Jewish Heritage Events Across Pro Baseball in 2026: The Complete Guide - YeahThatsKosher",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkdIU2JpZkR6THpuRVVBNVB5WVhXYWh0M2FKN1d5aGl3cUp2SjZUY3Q3QTJIUUMtaVVfZXR2SF9PRUpGM0xTN0pMcEFDTnRDZ2hfLWVUVHAtUndjVGhkTUdBZDdsQ192SzhTVlU4bmZ6aWhxZjd1V0IzR3F4RkNUM25ud2xfQ0Q3WGFRUk9NUTZZSmlFMlhHcmFaNkE1MTktVWtoUTNjMURrR3AtZFE?oc=5",
-      "category": "Native American / Indigenous",
-      "search": "Las Vegas Native American Heritage Month 2027",
-      "published": "Mon, 20 Apr 2026 15:33:43 GMT"
     },
     {
       "title": "Free Jazz in The Park Series - Clark County (.gov)",
